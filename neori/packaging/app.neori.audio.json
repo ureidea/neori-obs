@@ -1,0 +1,7 @@
+{
+  "name": "app.neori.audio",
+  "description": "neori — Chrome の伴奏タブを OBS に接続",
+  "path": "neori-host.exe",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://bhkgliokolhokadpjdcmjedgnlpgpnke/"]
+}

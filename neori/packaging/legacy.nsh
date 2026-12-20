@@ -1,0 +1,28 @@
+; Only the named files from the 0.2.x plug-in. Existing unpacked Chrome profiles
+; can still reference data\extension. Do not remove their files on upgrade.
+!macro RetireLegacy
+  Delete "$INSTDIR\data\node.exe"
+  Delete "$INSTDIR\data\Node-LICENSE.txt"
+  Delete "$INSTDIR\data\neori\engine\audio.mjs"
+  Delete "$INSTDIR\data\neori\engine\worker.mjs"
+  Delete "$INSTDIR\data\src\studio\stage.mjs"
+  Delete "$INSTDIR\data\src\studio\vocal.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\k.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\stage.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\filters.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\harmony.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\lead.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\mix.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\placement.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\processor.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\signal.mjs"
+  Delete "$INSTDIR\data\experiments\vocal-mix\rt\lead-echo.mjs"
+  Delete "$INSTDIR\data\src\studio\room.mjs"
+  RMDir "$INSTDIR\data\neori\engine"
+  RMDir "$INSTDIR\data\neori"
+  RMDir "$INSTDIR\data\experiments\vocal-mix\rt"
+  RMDir "$INSTDIR\data\experiments\vocal-mix"
+  RMDir "$INSTDIR\data\experiments"
+  RMDir "$INSTDIR\data\src\studio"
+  RMDir "$INSTDIR\data\src"
+!macroend

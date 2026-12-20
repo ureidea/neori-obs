@@ -1,0 +1,13 @@
+LIBRARY obs-frontend-api.dll
+EXPORTS
+    obs_frontend_add_dock_by_id
+    obs_frontend_add_event_callback
+    obs_frontend_add_save_callback
+    obs_frontend_get_profile_config
+    obs_frontend_get_recording_output
+    obs_frontend_get_streaming_output
+    obs_frontend_get_transition_duration
+    obs_frontend_remove_dock
+    obs_frontend_remove_event_callback
+    obs_frontend_remove_save_callback
+    obs_frontend_save
